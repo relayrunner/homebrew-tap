@@ -1,6 +1,6 @@
 cask "relayrunner" do
-  version "0.9.1"
-  sha256 "3d2d675f927eccdb532a9c710a92d9f551daed852cbd0d9beb1f44e491da08a4"
+  version "0.10.0"
+  sha256 "6ee3c998f25a793f37317b17207864f8457e42d023d7800a06857c400ac6c37b"
 
   url "https://github.com/relayrunner/relayrunner/releases/download/mac-v#{version}/RelayRunner-#{version}.dmg"
   name "RelayRunner"
